@@ -1,0 +1,38 @@
+{
+ "id": "./",
+ "name": "Paulo Pjetrushaj",
+ "short_name": "Paulo",
+ "description": "Portfolio of Paulo Pjetrushaj, performance marketer",
+ "lang": "en",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#4b1fff",
+ "theme_color": "#4b1fff",
+ "icons": [
+  {
+   "src": "app/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "app/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "app/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

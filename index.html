@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script>try{if(localStorage.getItem('lang')==='sq')location.replace('sq.html'+location.hash)}catch{}</script>
+<link rel="manifest" href="app-en.webmanifest"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Paulo"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="apple-touch-startup-image" href="app/start-750x1334.png" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)"><link rel="apple-touch-startup-image" href="app/start-1125x2436.png" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)"><link rel="apple-touch-startup-image" href="app/start-1170x2532.png" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)"><link rel="apple-touch-startup-image" href="app/start-1179x2556.png" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)"><link rel="apple-touch-startup-image" href="app/start-1206x2622.png" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)"><link rel="apple-touch-startup-image" href="app/start-828x1792.png" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)"><link rel="apple-touch-startup-image" href="app/start-1242x2688.png" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)"><link rel="apple-touch-startup-image" href="app/start-1260x2736.png" media="(device-width:420px) and (device-height:912px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)"><link rel="apple-touch-startup-image" href="app/start-1284x2778.png" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)"><link rel="apple-touch-startup-image" href="app/start-1290x2796.png" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)"><link rel="apple-touch-startup-image" href="app/start-1320x2868.png" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)">
 <link rel="canonical" href="https://paulopjetrushaj99-sys.github.io/"><link rel="alternate" hreflang="en" href="https://paulopjetrushaj99-sys.github.io/"><link rel="alternate" hreflang="sq" href="https://paulopjetrushaj99-sys.github.io/sq.html"><link rel="alternate" hreflang="x-default" href="https://paulopjetrushaj99-sys.github.io/">
 <title>Paulo Pjetrushaj, performance marketer</title>
 <meta name="description" content="Performance marketer focused on qualified leads. Eight case studies across nine European markets, with Meta, Google and Microsoft Ads, tracking and CRM.">
@@ -106,7 +107,27 @@ header h1{animation:wide 1.3s cubic-bezier(.16,.9,.2,1) both}@keyframes wide{fro
 .lg{display:flex;flex:none;padding:3px;border-radius:99px;background:#ffffff24}nav .lg a{display:grid;place-items:center;min-width:44px;height:44px;padding:0 8px;border-radius:99px;font-size:15px;font-weight:700}nav .lg [aria-current]{background:#fff;color:#4b1fff}
 @media(max-width:900px){nav{gap:16px}nav>a:last-of-type{display:block}nav .lg a:not(:last-child){display:grid}}
 @media(max-width:370px){nav{gap:8px}nav b{font-size:16px;line-height:1.2}nav>a{font-size:16px}}
-</style></head><body><div id="pg"></div>
+/* home-screen app only */
+.tabs{display:none}
+@media(display-mode:standalone){
+html{scroll-padding-top:env(safe-area-inset-top)}
+body{-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+.cap{position:fixed;inset:0 0 auto;height:env(safe-area-inset-top);background:#4b1fff;z-index:19}
+#pg{top:env(safe-area-inset-top)}
+header{padding-top:calc(24px + env(safe-area-inset-top))!important}
+footer{padding-bottom:calc(64px + env(safe-area-inset-bottom))!important}
+}
+@media(display-mode:standalone) and (max-width:900px){
+nav>a:last-of-type{display:none}
+footer{padding-bottom:calc(120px + env(safe-area-inset-bottom))!important}
+.tabs{position:fixed;inset:auto 0 0;z-index:18;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#120a2e;padding:6px max(6px,env(safe-area-inset-right)) env(safe-area-inset-bottom) max(6px,env(safe-area-inset-left));border-top:1px solid #3a2f63}
+.tabs a{display:grid;justify-items:center;gap:3px;padding:7px 2px 6px;color:#c3bbe2;text-decoration:none;font-size:12px;line-height:1.2;font-weight:600;border-radius:14px}
+.tabs svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tabs [aria-current]{color:#d2ff3a}
+@media(max-width:350px){.tabs a{font-size:11px}}
+}
+@media(orientation:landscape) and (max-height:500px){.band,.pin,.burst{padding-inline:max(5vw,18px,env(safe-area-inset-left),env(safe-area-inset-right))}}
+</style></head><body id="top"><div class="cap"></div><div id="pg"></div>
 <header class="band vio"><div class="in"><nav><b>Paulo Pjetrushaj</b><a href="#work">Case studies</a><a href="#experience">Experience</a><a href="#services">Services</a><a href="#contact">Contact</a><div class="lg" role="group" aria-label="Language"><a href="index.html" lang="en" hreflang="en" aria-label="EN, English" aria-current="true">EN</a><a href="sq.html" lang="sq" hreflang="sq" aria-label="SQ, Shqip">SQ</a></div></nav>
 <div class="hero"><div class="txt"><h1>Ad spend that turns into qualified leads</h1><p>I am a performance marketer. My focus is qualified leads, not just leads, for clinics and local businesses. I run the ads and build the tracking and CRM behind them.</p><a class="go" href="#work">See the results</a><a class="go b" href="mailto:paulopjetrushaj99@gmail.com?subject=CV%20request">Request my CV</a></div>
 <div class="stage" id="stage"><div class="disc"></div><div class="ph"><div class="scr" id="hs"></div></div><div id="tiles"></div></div></div></div><button id="pz" type="button">Pause motion</button></header>
@@ -125,6 +146,7 @@ header h1{animation:wide 1.3s cubic-bezier(.16,.9,.2,1) both}@keyframes wide{fro
 <div class="two"><div><h3>Where the numbers come from</h3><p>Counts are the leads, enquiries and conversions recorded in Meta Ads Manager and Google Ads, read between April and December 2026. The phone shows my own summary of them. Anything marked “I estimate” is my own figure.</p></div><div><h3>What stays private</h3><p>I do not name clients on a public page. Their targeting, offers and ad creative are not shown either. I am glad to explain my work in an interview.</p></div></div></div></section>
 </main>
 <footer class="band lime end" id="contact"><div class="in"><h2>Let’s talk about your next campaign</h2><a class="big" href="mailto:paulopjetrushaj99@gmail.com">paulopjetrushaj99@gmail.com</a><div class="ctas"><a class="cp" href="mailto:paulopjetrushaj99@gmail.com?subject=CV%20request">Request my CV</a><button class="cp" id="cp" type="button">Copy email address</button></div><p style="margin-top:36px;font-size:20px;font-weight:600">Based in Tirana. Open to performance and paid media roles internationally.</p><p class="note" style="margin-top:56px">Platform names and logos belong to their owners and show the tools I use.</p></div></footer>
+<div class="tabs" role="navigation" aria-label="Sections"><a href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a><a href="#work"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>Work</a><a href="#experience"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v11H4zM9 8V5h6v3M4 13h16"/></svg>Experience</a><a href="#services"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg>Services</a><a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4zM4 7l8 6 8-6"/></svg>Contact</a></div>
 <script>{
 const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,im=(f,a='')=>`<img src="logos/${f}.svg" alt="${a}" decoding="async">`;
 const C=[
@@ -195,4 +217,7 @@ $('wk').innerHTML=[['Local company','Meta Ads, Instagram, Facebook and Google Bu
 $('cp').onclick=async e=>{const b=e.target;try{await navigator.clipboard.writeText('paulopjetrushaj99@gmail.com');b.textContent='Copied'}catch{b.textContent='Press and hold the address to copy it'}setTimeout(()=>b.textContent='Copy email address',2500)};
 // language switch: remembers the choice and opens the other language at the same section
 document.querySelectorAll('.lg a').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('lang',a.hreflang)}catch{}const s=[...document.querySelectorAll('section[id],article[id],footer[id]')].filter(e=>e.getBoundingClientRect().top<innerHeight/2).pop();a.href=a.getAttribute('href').split('#')[0]+(s&&scrollY>innerHeight/2?'#'+s.id:'')}));
+// app tabs: mark the section being read
+const tb=[...document.querySelectorAll('.tabs a')],mark=()=>{const on=tb.filter(a=>document.getElementById(a.hash.slice(1)).getBoundingClientRect().top<innerHeight/2).pop()||tb[0];tb.forEach(a=>a===on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+if(getComputedStyle(tb[0].parentNode).display!=='none'){addEventListener('scroll',mark,{passive:true});mark()}
 }</script><noscript><p style="padding:24px">This portfolio needs JavaScript to show the case studies. Email: paulopjetrushaj99@gmail.com</p></noscript></body></html>
