@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paulopjetrushaj99-sys.github.io/sitemap.xml
